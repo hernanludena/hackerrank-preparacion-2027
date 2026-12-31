@@ -6,15 +6,28 @@ Práctica de Java 21 con Maven, sin dependencias de ejecución.
 
 [Enunciado en inglés y casos de ejemplo](docs/compare-users-list.md) · Java Intermediate · 30 minutos.
 
-Abre el archivo `pom.xml` como proyecto en IntelliJ IDEA, selecciona el JDK 21 y ejecuta el método `main` de cualquiera de las tres clases. Cada archivo incluye el enunciado, el modelo, el método solicitado y un ejecutor local. Las tres versiones son independientes para que puedas copiar una sola. Si la usas fuera del proyecto, quita la línea `package` y conserva el nombre `Solution.java`.
+## Practicar en IntelliJ IDEA
+
+1. Abre `pom.xml` como proyecto con JDK 21.
+2. Lee [Exercise.java](src/main/java/roc360/compareusers/Exercise.java) y completa el método `compareUsers` donde aparece `TODO`. La plantilla lanza una excepción hasta que la completes.
+3. Ejecuta `Exercise.main` para comprobar tu respuesta. Puedes usar `--stdin` para pegar un caso de prueba.
+
+[User.java](src/main/java/roc360/compareusers/User.java) contiene el modelo original. [Examples.java](src/main/java/roc360/compareusers/Examples.java) ejecuta los mismos casos para tu respuesta y las tres soluciones.
+
+<details>
+<summary>Ver las tres soluciones de referencia</summary>
+
+Ejecuta el método `main` de cada solución dentro del proyecto. Todas usan las clases compartidas.
 
 | Versión | Cómo compara los datos |
 | --- | --- |
 | [Listas](src/main/java/roc360/compareusers/listas/Solution.java) | Agrupa los 17 valores en el mismo orden y compara las listas. |
 | [Reflection](src/main/java/roc360/compareusers/reflection/Solution.java) | Lee los campos declarados de instancia y excluye el ID y campos sintéticos. |
-| [Igualdad](src/main/java/roc360/compareusers/igualdad/Solution.java) | Define equals y hashCode sobre el ID y los 17 atributos. Requiere poder editar User. |
+| [Igualdad](src/main/java/roc360/compareusers/igualdad/Solution.java) | Define equals y hashCode sobre el ID y los 17 atributos. Usa un envoltorio ValueUser para mantener intacta la plantilla. |
 
 El ID cero indica una inserción. Para un ID conocido, se devuelve el registro original si cambió algún atributo. Se ignoran los ID positivos desconocidos porque el enunciado no define ese caso. Con 17 atributos fijos y un HashMap, el tiempo promedio es O(n + m) y el espacio auxiliar O(n).
+
+</details>
 
 ## Pruebas
 

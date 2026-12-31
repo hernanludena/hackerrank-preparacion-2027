@@ -2,7 +2,7 @@
 set -eu
 cd "$(dirname "$0")"
 mkdir -p target/classes
-java -m jdk.compiler/com.sun.tools.javac.Main -source 21 -target 21 -encoding UTF-8 -d target/classes src/main/java/roc360/compareusers/*/Solution.java
+java -m jdk.compiler/com.sun.tools.javac.Main -source 21 -target 21 -encoding UTF-8 -d target/classes src/main/java/roc360/compareusers/*.java src/main/java/roc360/compareusers/*/Solution.java
 for version in listas reflection igualdad; do
     echo "=== $version ==="
     main="roc360.compareusers.$version.Solution"
