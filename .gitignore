@@ -1,6 +1,9 @@
 target/
 out/
-.idea/
+.idea/*
+!.idea/modules.xml
+!.idea/misc.xml
 *.iml
+!hackerrank-preparation-2027.iml
 *.class
 .DS_Store

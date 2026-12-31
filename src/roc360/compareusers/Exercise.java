@@ -111,8 +111,16 @@ The two zero ID user records are inserted. Add both to the inserted list.
 
 public class Exercise {
     public static void main(String[] args) {
-        new Examples(Exercise::compareUsers).run(args);
+        try {
+            new Examples(Exercise::compareUsers).run(args);
+        } catch (UnfinishedExercise pending) {
+            System.out.println("Compare Users List | Practice mode");
+            System.out.println("Replace the TODO in Exercise.compareUsers, then run this class again.");
+            System.out.println("To run a completed example, open ListComparisonSolution, ReflectionSolution or EqualitySolution.");
+        }
     }
+
+    private static final class UnfinishedExercise extends RuntimeException {}
 
     /*
      * Complete the 'CompareUsers' function below.
@@ -122,6 +130,6 @@ public class Exercise {
      */
     public static List<User>[] compareUsers(List<User> usersListInDB, List<User> newUsersList) {
         // TODO: Replace this line with your implementation.
-        throw new UnsupportedOperationException("Implement compareUsers in Exercise.java first.");
+        throw new UnfinishedExercise();
     }
 }
