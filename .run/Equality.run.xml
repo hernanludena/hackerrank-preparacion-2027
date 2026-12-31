@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Equality" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="roc360.compareusers.equality.EqualitySolution" />
+    <module name="hackerrank-preparation-2027" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

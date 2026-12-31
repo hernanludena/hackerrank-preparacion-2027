@@ -8,11 +8,12 @@ Plain Java 21. The JDK is the only requirement.
 
 ### Practice in IntelliJ IDEA
 
-1. Use **File → Open** and select the repository folder. In **File → Project Structure → Project**, select your installed JDK 21. The included IntelliJ module marks `src` as the source root.
-   If you previously imported the Maven project, open a fresh clone to avoid stale module settings.
-2. For a working example, open [ListComparisonSolution.java](src/roc360/compareusers/lists/ListComparisonSolution.java) and click the green Run arrow next to `main`.
-3. Read [Exercise.java](src/roc360/compareusers/Exercise.java). Replace the `TODO` and the exception in `compareUsers` with your implementation.
-4. Run `Exercise.main` to check your answer. The unmodified template prints practice instructions. To enter a custom test case, set the program arguments to `--stdin` and paste the input into the console.
+1. Open the repository **folder** containing `src`, `.idea` and `.run` using **File → Open**. If you are using an older Maven copy, extract the latest GitHub ZIP into a separate directory first.
+2. Under **File → Project Structure → Project → SDK**, select the installed JDK 21 by its actual name or use **Download JDK**. Under **Modules → Dependencies**, use **Project SDK**. Check that **Modules → Sources** lists `src` as a source root.
+3. Choose **Run All Solutions** in the toolbar and click Run. [Main.java](src/Main.java) runs all nine checks. To run one version, choose **Lists**, **Reflection** or **Equality**.
+4. For independent practice, edit [Exercise.java](src/roc360/compareusers/Exercise.java) and run **Practice**. The empty template prints instructions until you replace the TODO and exception. Use `--stdin` with an individual configuration to enter custom data.
+
+If the toolbar has no configurations, check that you opened the project root. You can also create an **Application** in **Run → Edit Configurations** with main class `Main` and module `hackerrank-preparation-2027`. To check the JDK independently of IntelliJ, run `sh verify.sh` from the repository root.
 
 [User.java](src/roc360/compareusers/User.java) contains the starter model. [Examples.java](src/roc360/compareusers/Examples.java) runs the same checks against your answer and all three reference solutions.
 

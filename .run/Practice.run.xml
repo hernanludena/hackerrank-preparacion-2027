@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Practice" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="roc360.compareusers.Exercise" />
+    <module name="hackerrank-preparation-2027" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
