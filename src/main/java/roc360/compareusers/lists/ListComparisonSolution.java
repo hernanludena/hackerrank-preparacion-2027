@@ -1,12 +1,12 @@
-package roc360.compareusers.listas;
+package roc360.compareusers.lists;
 
 import roc360.compareusers.Examples;
 import roc360.compareusers.User;
 import java.util.*;
 
-public class Solution {
+public class ListComparisonSolution {
     public static void main(String[] args) {
-        new Examples(Solution::compareUsers).run(args);
+        new Examples(ListComparisonSolution::compareUsers).run(args);
     }
 
     @SuppressWarnings("unchecked")

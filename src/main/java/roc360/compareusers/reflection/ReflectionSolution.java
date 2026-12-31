@@ -6,9 +6,9 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
 import java.util.*;
 
-public class Solution {
+public class ReflectionSolution {
     public static void main(String[] args) {
-        new Examples(Solution::compareUsers).run(args);
+        new Examples(ReflectionSolution::compareUsers).run(args);
     }
 
     @SuppressWarnings("unchecked")

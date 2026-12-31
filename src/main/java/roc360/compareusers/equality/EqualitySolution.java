@@ -1,12 +1,12 @@
-package roc360.compareusers.igualdad;
+package roc360.compareusers.equality;
 
 import roc360.compareusers.Examples;
 import roc360.compareusers.User;
 import java.util.*;
 
-public class Solution {
+public class EqualitySolution {
     public static void main(String[] args) {
-        new Examples(Solution::compareUsers).run(args);
+        new Examples(EqualitySolution::compareUsers).run(args);
     }
 
     @SuppressWarnings("unchecked")
